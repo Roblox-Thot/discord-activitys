@@ -38,12 +38,16 @@
 20minutetilldawn/minutestilldawn.exe
 20xx.exe
 270  two seventy us election/270.exe
+2fightsin2tightspaces.exe
 2xko/live/lion/binaries/win64/lion-win64-shipping.exe
 2xko/live/lion/binaries/win64/lion.exe
 30xx/30xx.exe
 35mm/35mm.exe
 360 no scope arena/360noscopearena.exe
 3d aim trainer/3dat.exe
+4249100_launcher.exe
+4249110_launcher.exe
+4249120_launcher.exe
 4d miner demo/4d miner.exe
 4d minesweeper/4d minesweeper 64.exe
 50 floors the paranormal investigators prologue/50floors.exe
@@ -88,10 +92,13 @@
 [ninja gaiden master collection] ninja gaiden 3 razor's edge/ninja gaiden 3 razor's edge.exe
 _beta_/wow-64.exe
 _beta_/wow.exe
+_forever_/world of warcraft.app
+_forever_/wow.exe
 _ptr_/wow-64.exe
 _ptr_/wow.exe
 _retail_/cod22/cod22-cod.exe
 _retail_/sp22/sp22-cod.exe
+_retail_/world of warcraft.app
 _retail_/wow-64.exe
 _retail_/wow.exe
 _windows/darkest.exe
@@ -356,6 +363,7 @@ anger foot/anger foot.exe
 angry birds vr isle of pigs/angry-birds-vr-isle-of-pigs.exe
 angry video game nerd adventures/avgn.exe
 angvik/nw.exe
+aniimo.exe
 animal jam - play wild!/play wild.exe
 animal revolt battle simulator/animal revolt battle simulator.exe
 animal shelter 2 prologue/animal shelter 2 prologue.exe
@@ -406,6 +414,7 @@ aokana/aokana.exe
 aom_release_final.exe
 aomx.exe
 aooni/aooni.exe
+aooni2.exe
 aot/aot.exe
 aot2/aot2_eu.exe
 aow3.exe
@@ -455,6 +464,7 @@ arizona sunshine 2/arizonasunshine2.exe
 arizonasunshine.exe
 ark recode/ark recode.exe
 arkhamvr.exe
+arkheron.exe
 arma 2 operation arrowhead/arma2oa.exe
 arma 2/arma2.exe
 arma 3/arma3_x64.exe
@@ -861,6 +871,7 @@ bin/spacelords.exe
 bin/squishy.exe
 bin/srs.exe
 bin/stalcraftw.exe
+bin/stalzonew.exe
 bin/strangebrigade.exe
 bin/supertux2.exe
 bin/supporttool.exe
@@ -925,6 +936,7 @@ bioshockinfinite.exe
 biped/biped.exe
 biphase/biphase.exe
 bird/bird.exe
+birdgame3.exe
 birdgut/birdgut.exe
 birds aren't real the game/birds aren't real.exe
 birth/birth.exe
@@ -1423,6 +1435,7 @@ chess for idiots/chess for idiots.exe
 chess'extra/chess'extra.exe
 chess/chess.exe
 chess2.app
+chess2.exe
 chicken farm 2k17/cfs_2k17_v2.exe
 chicken invaders 2/ci2rm.exe
 chicken invaders 3/ci3.exe
@@ -1564,6 +1577,7 @@ cocoon/universe.exe
 cod.exe
 cod23/cod23-cod.exe
 cod25-cod.exe
+cod26-cod.exe
 cod2mp_s.exe
 cod2sp_s.exe
 codename cure/cure.exe
@@ -1638,6 +1652,7 @@ commandos beyond the call of duty/coman_mp.exe
 commissar escape simulator/commissar escape simulator.exe
 common/master levels of doom/dosbox.exe
 common/one unit whole blood/dosbox.exe
+common/sable/sable.exe
 common/tanki online.exe
 common/tomb raider (i)/dosbox.exe
 common/xcom ufo defense/dosbox.exe
@@ -1771,6 +1786,7 @@ crime simulator prologue/crime simulator prologue.exe
 crime simulator/crime simulator.exe
 crimesight/crimesight.exe
 crimsonland.exe
+crimsonmoonng.exe
 crimzon clover/crimzonclover_wi.exe
 critter clicker/critter clicker.exe
 critter cove/critter cove.exe
@@ -1963,6 +1979,7 @@ dawn of war soulstorm/tyranid_mod_0.5b3_installer.exe
 dawn of war soulstorm/tyranidsuninstall.exe
 dawnlands/dawnlands.exe
 dawnofman.exe
+dawnwalker.exe
 day of defeat source/hl2.exe
 day of the tentacle remastered/dott.exe
 dayofinfamy.exe
@@ -2028,6 +2045,7 @@ deadrising3.exe
 deadrising4/deadrising4.exe
 deadspace2.exe
 deadswitch 3/deadswitch3.exe
+deadzone2steam.exe
 dealer simulator/dealer simulator.exe
 dealerslife/dealer's life.exe
 dealerslife2/dealerslife2.exe
@@ -2385,6 +2403,7 @@ dragonfall.exe
 dragonfield/dragonfield.exe
 dragonfinsoup.exe
 dragonheir silent gods/dragonheir.exe
+dragonheir.exe
 dragonia/game.exe
 dragonnest.exe
 dragons dogma 2 character creator & storage/dd2ccs.exe
@@ -2445,6 +2464,8 @@ drunken wrestlers/drunkenwrestlers.exe
 drunkn bar fight on halloween/dbfh.exe
 drunkn bar fight/dbf.exe
 ds.exe
+dsclient-win64-shipping.exe
+dsclient.exe
 dubdash.exe
 duck detective the ghost of glamping/duck detective - the ghost of glamping.exe
 duck detective the secret salami/duck detective - the secret salami.exe
@@ -2612,6 +2633,7 @@ elitedangerous64.exe
 elon simulator 2019/elon simulator 2019.exe
 elsword.exe
 elven assassin/elven assassin.exe
+em-win64-shipping.exe
 emberknights/emberknights_64.exe
 emberward/emberward.exe
 embr/fireproject.exe
@@ -2672,6 +2694,7 @@ eohd/etrian odyssey.exe
 epic battle fantasy 3/epic battle fantasy 3.exe
 epic battle fantasy 4/ebf4.exe
 epic battle fantasy 5/epic battle fantasy 5.exe
+epic games/sable/sable.exe
 epic roller coasters/epic roller coasters.exe
 epido/epido.exe
 epistory/epistory.exe
@@ -2735,6 +2758,7 @@ eurotrucks.exe
 eurotrucks2.exe
 ev3 - drag racing/ev3.exe
 evacuation/hl2.exe
+eve online.app
 evelauncher.exe
 evenicle/evenicle.exe
 event[0]/event0.exe
@@ -2787,6 +2811,8 @@ exo one prologue/exo one.exe
 exo one/exo one.exe
 exoblast/exoblast.exe
 exocolonist/exocolonist.exe
+exodus-win64-shipping.exe
+exodus.exe
 exoprimal(betatest)/exoprimal_beta.exe
 expeditions viking/expeditions viking.exe
 expendabros.exe
@@ -2982,6 +3008,7 @@ ffxv_s.exe
 fibbage xl/fibbage xl.exe
 field of glory ii/autorun.exe
 fields of battle/fob.exe
+fields of mistria/fieldsofmistria
 fields of mistria/fieldsofmistria.exe
 fifa 19/fifa19.exe
 fifa 20/fifa20.exe
@@ -3312,6 +3339,7 @@ gamemaker studio 2/gamemaker.exe
 gamemd.exe
 gamer girls 2/gamer_girls_2.exe
 gameroyale2.exe
+games/sable/sable.exe
 games/specialforce2/binaries/win32/sf2.exe
 games/starrail.exe
 gang beasts.exe
@@ -3507,6 +3535,8 @@ granny simulator/granny simulator.exe
 granny/granny.exe
 grapple/grapple.exe
 grapples galore/grapples galore.exe
+graszyfrow.exe
+gravebound.exe
 graveyard keeper.exe
 gravity sketch vr/gravitysketchvr.exe
 grb.exe
@@ -3734,6 +3764,7 @@ hearthstone.exe
 heartofcrownonline/heartofcrown.exe
 heartofthemachine/heartofthemachine.exe
 hearts of iron iv/hoi4.exe
+heat/bin/engine_launcher.exe
 heat/heat.exe
 heat_signature.exe
 heave ho/heaveho.exe
@@ -3768,6 +3799,8 @@ hello charlotte/game.exe
 hello kitty island adventure/hello kitty.exe
 hellpoint the thespian feast/hellpoint.exe
 hellpoint/hellpoint.exe
+hellraiser-win64-shipping.exe
+hellraiser.exe
 hellseed_demo/hellseed_demo.exe
 hellsign/hellsign.exe
 hellslave/hellslave.exe
@@ -3832,7 +3865,7 @@ heroesofthestorm.exe
 heroesofthestorm_x64.exe
 herranwalt lawyers legacy/lawyerslegacy.exe
 hertrees2win/hertrees-thepuzzlehouse.exe
-hex.exe
+hex shards of fate/hex.exe
 hexagon knockout/hexagon knockout.exe
 hexarchy/hexarchy-win64.exe
 hexceed/hexceed.exe
@@ -4205,6 +4238,8 @@ inversus/inversus.exe
 invertedangel/inverted angel.exe
 invisibleinc.exe
 invisigun reloaded/invisigun.exe
+invokers.app
+invokers.exe
 ion fury/fury.exe
 ionbranch.exe
 ionbranch_be.exe
@@ -4287,6 +4322,7 @@ jesus christ rpg/game.exe
 jet island/jetisland.exe
 jet set radio/jsrsetup.exe
 jetlancer/jet lancer.exe
+jf.exe
 jigoku kisetsukan/jigoku_kisetsukan.exe
 jigsaw puzzles infinite/jigsaw.exe
 jk.exe
@@ -4919,7 +4955,6 @@ mana spark/manaspark.exe
 mandagon/mandagon.exe
 manhunt/manhunt.exe
 maniac/maniac.exe
-maniaplanet.exe
 maniaplanet_tmstadium/maniaplanet.exe
 manifold garden/manifoldgarden.exe
 mannequin/mannequin.exe
@@ -4927,10 +4962,15 @@ manosaba_demo/manosaba.exe
 manosaba_game/manosaba.exe
 mansions of madness/mansions of madness.exe
 manual samuel/manual samuel.exe
+maple/maplestory.exe
 mapleroyals.exe
+maplestory classic world.app
 maplestory worlds/msw.exe
-maplestory.exe
+maplestory.app
+maplestory/appdata/maplestory.exe
+maplestory/maplestory.exe
 maplestory2.exe
+maplestorycw/appdata/maplestory.exe
 maplestoryn/maplestoryn.exe
 marble it up!/marble it up.exe
 marble world/marble world.exe
@@ -5379,6 +5419,7 @@ mr. prepper prologue/mrprepperprologue.exe
 mr.president!/mr.prez.exe
 mro-win64-shipping.exe
 mrprepper/mrprepper.exe
+mscw/maplestory.exe
 mst/metal slug tactics.exe
 mtga.app
 mtga.exe
@@ -5528,6 +5569,8 @@ neighbours from hell/bin/game.exe
 nejisimtma02demo/nejisimtma02trial.exe
 neko arena/neko arena.exe
 nekojishi.exe
+nekomedemo.exe
+nekomesteamdemo-win64-shipping.exe
 nekopara - catboys paradise/nekopara - catboys paradise.exe
 nekopara extra/nekopara_extra.exe
 nekopara vol. 1 demo/nekopara_vol1_trial.exe
@@ -5810,6 +5853,8 @@ oni/oni.exe
 onigiri shop simulator/onigirishopsimulator.exe
 onigiri/onigiri.exe
 onimusha/game.exe
+onimushawots.exe
+onimushawots_demo.exe
 oninaki demo/oninaki demo.exe
 onirism/onirism.exe
 only if/only if.exe
@@ -5848,6 +5893,7 @@ ori.exe
 oride.exe
 oriental empires/oriental empires.exe
 orion sandbox enhanced/orion sandbox enhanced.exe
+orionclient-win64-shipping.exe
 orpheus's dream/orpheus's dream.exe
 orwell ignorance is strength/ignorance.exe
 orwell.exe
@@ -5991,6 +6037,7 @@ patch/tos.exe
 patch/updater_downloader.exe
 patchwork/pxw.exe
 path of achra/pathofachra.exe
+path of exile 2 - poe2_production/pathofexile.exe
 path of exile 2 taiwan/pathofexile.exe
 path of exile 2 taiwan/pathofexilesteam.exe
 path of exile 2/pathofexile.exe
@@ -6069,6 +6116,7 @@ pesticidenotrequired/pesticide not required.exe
 pet idle/pet idle.exe
 pet shop simulator prologue/pet shop.exe
 pet shop simulator/pet shop.exe
+petitplanet.exe
 pets hotel prologue/pets hotel.exe
 pets hotel/pets hotel.exe
 pewdiepie legend of the brofist/pewdiepielegendofthebrofist.exe
@@ -6509,6 +6557,7 @@ re3/re3.exe
 re3demo/re3demo.exe
 re5dx9.exe
 re7.exe
+re9.exe
 reactivedrop.exe
 read only memories/rom.exe
 realflight evolution/realflight64.exe
@@ -6667,6 +6716,7 @@ rift/glyphclientapp.exe
 rift_x64.exe
 riftofthenecrodancerostvolume1/riftofthenecrodancer.exe
 riftwizard/riftwizard.exe
+riftwizard3.exe
 riichicity/mahjong-jp.exe
 rik.exe
 rims/rims.exe
@@ -6785,6 +6835,8 @@ rottr.exe
 rounds of zombies/zombie.exe
 rounds/rounds.exe
 rover mechanic simulator/rms.exe
+roworld/game.exe
+roworldsea/downloader.exe
 royal crown/gameguard.des
 royal revolt ii/rr-tournament.exe
 rpg maker 2003/rpg2003.exe
@@ -6812,6 +6864,7 @@ run zeus run/zeusrunner.exe
 rune dice.exe
 rune factory 4 special/rf4s.exe
 rune factory 5/rune factory 5.exe
+runelite.app
 runelite/runelite.exe
 runes of magic/client.exe
 runescape.app
@@ -6851,7 +6904,7 @@ s.k.i.l.l/binaries/win32/sf2.exe
 s4league/s4client.exe
 sab/super auto battlemon.exe
 sabbat of the witch/sabbatofthewitch.exe
-sable/sable.exe
+sable/content/sable.exe
 sacred gold/sacred.exe
 sacred sword princesses/ssp.exe
 sacred2.exe
@@ -6897,7 +6950,6 @@ sanctuaryrpg - black edition/sanctuaryrpg.exe
 sanctumgame-win32-shipping.exe
 sandbox/sandbox.exe
 sandboxels/sandboxels.exe
-sands/sands.exe
 sandstorm/insurgencyeac.exe
 sandstorm_beta/insurgencyeac.exe
 sandtrix+ demo/sandtrix.exe
@@ -7186,6 +7238,9 @@ silent dream/game.exe
 silent hunters wolves of the pacific/sh4.exe
 silent still 2/silent still 2.exe
 silica/silica.exe
+silver palace.exe
+silverpalace.exe
+silverpalaceclient-win64-shipping.exe
 sim companies/sim companies.exe
 sim racing telemetry/simracingtelemetry.exe
 simairport/simairport.exe
@@ -7406,6 +7461,7 @@ sow1 project/symphonyofwar.exe
 sp23/sp23-cod.exe
 sp24/sp24-cod.exe
 sp25-cod.exe
+sp26-cod.exe
 space bear/spacebear.exe
 space beast terror fright/sbtf_pub.exe
 space commander war and trade/spacecommander.exe
@@ -7715,6 +7771,7 @@ stronghold definitive edition/stronghold 1 definitive edition.exe
 stronghold kingdoms/strongholdkingdoms.exe
 stronghold legends/strongholdlegends.exe
 stronghold/stronghold.exe
+stronghold4.exe
 struckd - 3d game creator/struckd.exe
 struggling/struggling.exe
 studyinsteampunk.exe
@@ -8079,6 +8136,8 @@ tew2.exe
 texas hold'em poker pokerist/texas poker.exe
 textorcist/textorcist.exe
 tfil.exe
+tftclient-win64-shipping.exe
+tftclient.exe
 tgaac/tgaac.exe
 tgvvoyages/standalone.exe
 th07.exe
@@ -8448,10 +8507,13 @@ theimpossiblegame/impossiblegame.exe
 theinnerworld.exe
 thelab.exe
 thelaststandlegacycollection.app/thelaststandlegacycollection.exe
+thelineclient-win64-shipping.exe
+thelineclient.exe
 them bombs demo/them bombs demo.exe
 them's fightin' herds/them's fightin' herds.exe
 themisfits.exe
 themonsterinside/the monster inside.exe
+themound-win64-shipping.exe
 thenewz.exe
 thepark.exe
 thepriceofflesh-market/thepriceofflesh.exe
@@ -9000,6 +9062,7 @@ vikingrage.exe
 vikings - wolves of midgard/vikings.exe
 villagerhapsody/village.exe
 vindefiant demo/vindefiant.exe
+vindictus defying fate demo/vindictus.exe
 vindictus.exe
 vindictus_x64.exe
 viridi.exe
@@ -10949,7 +11012,6 @@ world of sea battle/worldofseabattleclient.exe
 world of shooting/world of shooting.exe
 world of talesworth/worldoftalesworth.exe
 world of tennis roaring 20s/worldoftennis.exe
-world of warcraft.app
 world war armies/worldwararmies.exe
 world war legion/worldwarlegion.exe
 world's dawn/game.exe
@@ -10973,6 +11035,7 @@ worn thin/worn thin.exe
 worshippersofcthulhu/worshippersofcthulhu.exe
 wot heat/bin/engine_launcher.exe
 wotblitz.exe
+wowb.exe
 wowclassic.exe
 wowowow korone box/wowowow korone box.exe
 wowt-64.exe
