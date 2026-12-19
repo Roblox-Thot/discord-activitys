@@ -15,7 +15,6 @@
 0 Degrees
 0 Rally Desert Race: Offroad Dirt Simulator
 007 First Light
-1 Gēn xiāngcháng zǒujiānghú
 1 Square
 1,000,000,000 Spells
 1-2-Whopping Word Search!
@@ -127,7 +126,7 @@
 3D Air Hockey
 3D Billiards: Pool & Snooker
 3D Box Sokoban
-3D Chess Game
+3D Chess Game Plus
 3D Hidden Object Challenge
 3D MiniGolf
 3D MiniGolf: Makeover-Edition
@@ -136,7 +135,7 @@
 3DMark
 3M Spain Foundation: Stem + VR
 3on3 FreeStyle: Rebound
-3on3 Freestyle: Ultimate Edition
+3on3 Freestyle: Rebound - Ultimate Edition
 4 Penny Coffins
 4 Pics 1 Word Quiz
 4 in a Row Connect+
@@ -283,6 +282,7 @@ A Painter's Tale: Curon, 1950
 A Park Full of Cats
 A Pinball Game That Makes You Mad
 A Place for Every Potion
+A Place for Hue
 A Place, Forbidden
 A Plague Tale: Innocence
 A Plague Tale: Requiem
@@ -296,6 +296,7 @@ A Shelter Full of Cats
 A Short Hike
 A Simple Job
 A Simple Life with My Unobtrusive Sister
+A Single Sausage Roams the World
 A Sky Full of Stars
 A Smithing Game
 A Solitaire Mystery
@@ -393,7 +394,6 @@ AK-xolotl
 AK-xolotl Demo
 AL QMRAH RESTAURANT
 ALARA Prime
-ALL PASSENGERS BUCKLE UP
 ALL WILL FALL
 ALTEREDBLOOD+
 ALTF4
@@ -409,7 +409,6 @@ ANIWARS
 ANKI
 ANLIFE: Motion-Learning Life Evolution
 ANNO: Mutationem
-ANNO: Mutationem
 ANOMALITH
 ANONYMOUS;CODE
 ANOTHER EDEN
@@ -418,6 +417,7 @@ ANTHEM#9
 ANTONBLAST
 AO Tennis 2
 APB Reloaded
+APBU
 APE OUT
 APICO
 APICO Demo
@@ -460,7 +460,6 @@ ATV Drift & Tricks
 ATV Monster Racing Simulator Rally Cross
 ATV Renegades
 AUDIOMECH: your music transformed
-AUTOMATE DEATH
 AVA: Dog Tag
 AVICII Invector
 AWAY: Journey to the Unexpected
@@ -874,6 +873,7 @@ Aloft
 Aloft Demo
 Alone Musc
 Alone With You
+Alone at School: Christmas
 Alone at Sea
 Alone in the Dark
 Alone in the Dark Prologue: Grace in the Dark
@@ -967,7 +967,6 @@ Among Us 3D
 Among Us 3D: VR
 Among Us Story: On Guard
 Among the Sleep
-Among the Sleep Demo
 Among the Trolls
 Among the Waves
 Amorous
@@ -1056,6 +1055,7 @@ Animation Throwdown: The Quest for Cards
 Anime Dance-Off: Around the World
 Anime Dance-Off: Ghost Party
 Anime Dance-Off: Party Total
+Anime Girls
 Anime Girls Basketball League
 Anime Girls Military Strike
 Anime Girls Switch Puzzles
@@ -1085,6 +1085,7 @@ Anno 1701: History Edition
 Anno 1800
 Anno 2070
 Anno 2205
+Anno: Mutationem
 Annulus
 Ano Ko wa Ore kara Hanarenai
 Anode Heart
@@ -1207,6 +1208,7 @@ Arc of Alchemist
 Arc the Lad: Twilight of the Spirits
 ArcRunner
 Arca's Path
+Arcade Archives Penguin-Kun Wars
 Arcade Archives: ARABIAN
 Arcade Archives: Argus
 Arcade Archives: Assault
@@ -1248,6 +1250,7 @@ Arcade Archives: Metal Hawk
 Arcade Archives: Moon Shuttle
 Arcade Archives: Mystic Warriors
 Arcade Archives: Märchen Maze
+Arcade Archives: NINJA GAIDEN
 Arcade Archives: Naughty Boy
 Arcade Archives: Numan Athletics
 Arcade Archives: Othello
@@ -1284,6 +1287,7 @@ Arcade Archives: VENDETTA
 Arcade Archives: VIOLENCE FIGHT
 Arcade Archives: VS. CASTLEVANIA
 Arcade Archives: Volfied
+Arcade Archives: Vs. Pinball
 Arcade Archives: Youkai Douchuki
 Arcade Archives: vs. Super Xevious Mystery of Gump
 Arcade Classics
@@ -1485,6 +1489,7 @@ Asphalt Legends
 Asphalt Legends Unite
 Aspire: Ina's Tale
 Aspis
+Ass Escape
 Assassin Run 2D
 Assassin's Creed Black Flag Resynced
 Assassin's Creed Brotherhood
@@ -1661,6 +1666,7 @@ Autobahn Police Simulator
 Autobahn Police Simulator 2
 Autobahn Police Simulator 3
 Automachef
+Automate Death
 Automate It
 Automation Empire
 Automation: The Car Company Tycoon Game
@@ -1796,7 +1802,6 @@ BMX Bastards
 BMX Streets
 BOAA
 BOB LOGISTICS
-BOKUKAN5 TOKYO (HND) I am an Air Traffic Controller
 BOKURA
 BOMBACON!
 BOMBANANA!
@@ -2190,6 +2195,7 @@ Bazooka: Rhythm Game
 Be Funny Now!
 Be My Horde
 Be Queen Bee
+Be@rbrick Heroes
 Beach Buggy Racing
 Beach Buggy Racing 2
 Beach Club Simulator 2024
@@ -2761,7 +2767,6 @@ Boba Tea Shop Simulator
 Bober Bros: The Hole
 Bobo & Momo
 Bobo Bay
-Bocce
 BodyCam 2026
 BodyCam GangZone
 BodyRecords
@@ -2776,6 +2781,7 @@ Bogos Binted?
 Boid
 Bokosuka Wars
 Bokosuka Wars II
+Bokukan5: Tokyo HND
 BoltBreak 2
 Bomb Bots Arena
 Bomb Bowling X
@@ -3218,7 +3224,7 @@ Bus Simulator: Car Driving
 Bus Simulator: City Driving Ultimate
 Bus Terminal Simulator
 Bus World
-Business Tour - Online Multiplayer Board Game
+Business Tour
 Bust-A-Move
 Bust-A-Move 2: Arcade Edition
 Bustafellows
@@ -4126,6 +4132,7 @@ Class of Heroes 3: Remaster
 Classic Journey
 Classic Marathon
 Classic Marathon 2
+Classic Marathon Infinity
 Classic Pool
 Classic Racers
 Classic Sudoku
@@ -4607,6 +4614,7 @@ Cover Fire
 Covid Smasher
 Cowboy Duel: Red Wild West Massacre
 Cowboy Life Simulator
+Cozy Archivist Simulator
 Cozy Banker
 Cozy Builder
 Cozy Campfire Club
@@ -4806,7 +4814,6 @@ Crossing Souls
 Crossout Remastered
 Crossovers by POWGI
 Crossroads Inn
-Crossword Puzzle
 Crossy Road Castle
 Crossy Word
 Crow Country
@@ -5036,7 +5043,6 @@ DARKLAND II
 DARQ
 DARQ: Ultimate Edition
 DASHBALL
-DAVIGO
 DAVY x JONES
 DC Dual Force
 DC League of Super-Pets: The Adventures of Krypto and Ace
@@ -5108,7 +5114,7 @@ DJMAX Respect
 DK Online
 DKO: Divine Knockout
 DLC Quest
-DNF DUEL
+DNF Duel
 DO NOT FEED THE VIRUS
 DOGWALK
 DOKAPON! Sword of Fury
@@ -5311,6 +5317,7 @@ Dauntless
 Dave the Diver
 Dave's Fun Algebra Class: Remastered
 Dave's Wrecking Yard 3D
+Davigo
 Davigo
 Dawn Apart
 Dawn Break
@@ -5697,8 +5704,8 @@ Derail Valley
 Descenders
 Descenders Next
 Descending The Woods
+Descent
 Descent: Road to Legend
-Descent: Underground
 Desecrators
 Desert Bus VR
 Desert Cleaner
@@ -6603,6 +6610,7 @@ Dungeon Warfare
 Dungeon Warfare 2
 Dungeon Warfare III
 Dungeon Within
+Dungeon and Fighter: Innovation Century
 Dungeon and Gravestone
 Dungeon of Erotic Master Reboot
 Dungeon of the Endless
@@ -6838,6 +6846,7 @@ Echoshift
 Eclipsium
 Eco
 EcoGnomix
+Economy Bros
 Ecopunk
 Ecosystem
 Ecosystem Demo
@@ -7378,10 +7387,10 @@ Ezbench
 F*ck Stalin
 F.A.R.M.S.: Chill Factory
 F.E.A.R.
-F.E.A.R.
 F.E.A.R. 2: Project Origin
 F.E.A.R. 3
 F.E.A.R. Files
+F.E.A.R.: First Encounter Assault Recon
 F.I.S.T.: Forged In Shadow Torch
 F1 2012
 F1 2013
@@ -7421,7 +7430,6 @@ FATE: Reawakened
 FATE: Undiscovered Realms
 FBC: Firebreak
 FD 27: Direct Your Football Club
-FEAR OF FAITH
 FEED THE AI
 FEED THE QUEEN
 FELLOWSHIP
@@ -7780,6 +7788,7 @@ Fe
 Fear & Hunger
 Fear & Hunger 2: Termina
 Fear FA 98
+Fear Of Faith
 Fear The Reaper
 Fear Therapy
 Fear of BIOSEC
@@ -7789,8 +7798,8 @@ Fear the Spotlight
 Fear the Timeloop
 Fear the Unknown: Dave Story
 Fearful Symmetry & The Cursed Prince
-Fears to Fathom - Episode 2
 Fears to Fathom: Carson House
+Fears to Fathom: Home Alone
 Fears to Fathom: Ironbark Lookout
 Fears to Fathom: Norwood Hitchhike
 Fears to Fathom: Scratch Creek
@@ -7986,7 +7995,7 @@ First Cut: Samurai Duel
 First Date: Late to Date
 First Dwarf
 First Racer
-First Strike
+First Strike: Classic
 FirstPlate
 Fischer's Fishing Journey
 Fish
@@ -8626,7 +8635,6 @@ GTAIII
 GTFO
 GTTOD: Get to the Orange Door
 GUG
-GUNBOAT-8
 GUNDAM BREAKER 4
 GUNDAM VERSUS
 GUNDEMONIUMS
@@ -8636,7 +8644,6 @@ GX Sudoku
 Gabby's Dollhouse: Ready to Party
 Gacha Capsule Shop Simulator: Akihabara
 Gacha Club
-Gacha Girls United
 Gacha Life
 Gacha Life 2
 Gachi Heroes
@@ -8871,7 +8878,7 @@ Geometry Dash Meltdown
 Geometry Dash SubZero
 Geometry Dash World
 Geometry Genius: Shapes
-Geometry Jump: Impossible Game
+Geometry Jump
 Geometry May. I swear it's a nice free game
 Geometry Wars 3: Dimensions Evolved
 Geometry Wars: Retro Evolved
@@ -9459,6 +9466,7 @@ GunZ 2: The Second Duel
 GunZ: The Duel
 Gunbird
 Gunboat God
+Gunboat-8
 Gunbot Diplomacy
 GunboundM
 Gunbrella
@@ -9784,6 +9792,7 @@ Hatsune Miku VR: Future Live - 1st Stage
 Hatsune Miku: Project DIVA Mega Mix+
 Hatsune Miku: Project Diva Future Tone
 Hatsune Miku: Project Diva X
+Haul Yeah!
 Haunt Chaser
 Haunt the House: Terrortown
 Haunted Dungeons: Hyakki Castle
@@ -10064,7 +10073,7 @@ Hex Tunnel Touch
 Hex of Steel
 HexAim
 Hexa Maze
-Hexa Puzzle
+Hexa Puzzle Game
 Hexa River
 Hexagon Knockout
 Hexaluga: Weapon and Shield
@@ -10222,12 +10231,12 @@ Hole io
 Holey
 Holiday Eye Spy
 Holiday Party: Mascot Brawl
+Hollow City
 Hollow Cocoon
 Hollow Home
 Hollow Knight
 Hollow Knight: Silksong
 Hollow Survivors
-HollowCity:EscapeFromSeoul
 Hollowbody
 Hollywood Animal
 Holo ADV: SakuraSingularity.exe
@@ -11028,7 +11037,7 @@ Investour
 Invincible Presents: Atom Eve
 Invincible Vs.
 Invisible, Inc.
-Invisible, Inc.: Console Edition
+Invisible, Inc.: Nintendo Switch Edition
 Invisigun Reloaded
 Invitation to Fear
 Invocation: The Festival of Souls
@@ -11659,7 +11668,7 @@ King's Bounty: Warriors of the North
 King's Heir: Rise to the Throne
 King's Orders
 King's Quest
-King's Quest
+King's Quest: Chapter I - A Knight to Remember
 Kingdom Ascension
 Kingdom Come: Deliverance
 Kingdom Come: Deliverance II
@@ -12056,6 +12065,7 @@ Last Whisper
 Last Wings
 Last Year
 Last Year: The Nightmare
+Late Night Chats
 Late Shift
 Later Alligator
 Lateral Thinking Together
@@ -12175,7 +12185,7 @@ Legion Was Here
 Legionbound
 Legitimate Space Corp Simulator LLC
 Legrand Legacy
-Leisure Suit Larry 1 - In the Land of the Lounge Lizards
+Leisure Suit Larry 1: In the Land of the Lounge Lizards
 Leisure Suit Larry: Magna Cum Laude - Uncut and Uncensored
 Leisure Suit Larry: Wet Dreams Don't Dry
 Leisure Suit Larry: Wet Dreams Dry Twice
@@ -13120,7 +13130,6 @@ MapleStory Worlds
 Mapping Creator
 Maquette
 Marathon
-Marathon Infinity
 Marauders
 Marble Combat
 Marble It Up!
@@ -13308,6 +13317,7 @@ Meadow
 Meadow Gallop
 Mean Beans
 Meaningless Random Numbers
+Meat Engine
 Meat Grinder
 Meat Veterans
 Meat Without Master
@@ -13495,10 +13505,10 @@ Metal Gear Solid HD Edition: 2 & 3
 Metal Gear Solid Master Collection: Volume 1
 Metal Gear Solid Master Collection: Volume 1 - Bonus Content
 Metal Gear Solid Master Collection: Volume 2
+Metal Gear Solid Master Collection: Volume 2 - Bonus Content
 Metal Gear Solid V: Ground Zeroes
 Metal Gear Solid V: The Definitive Experience
 Metal Gear Solid V: The Phantom Pain
-Metal Gear Solid: Master Collection Vol. 2 Bonus Content
 Metal Gear Solid: Peace Walker - Master Collection Version
 Metal Gear Survive
 Metal Heads - Alpha Demo
@@ -14470,7 +14480,6 @@ NEO: The World Ends with You
 NEOTAG League
 NEOVERSE
 NEScape!
-NEVER HAPPENED
 NEXT JUMP: Shmup Tactics
 NFL Pro Era
 NGL Biathlon 2026
@@ -14622,7 +14631,7 @@ Nehrim: At Fate's Edge
 Neighborhoods
 Neighbors: Suburban Warfare
 Neighbours Back From Hell
-Neighbours From Hell Compilation
+Neighbours from Hell: Compilation
 Nekketsu! Street Basketball All-Out Dunk Heroes
 Neko Arena
 Neko Atsume VR
@@ -14698,6 +14707,7 @@ Never Alone: Kisima Ingitchuna
 Never Be Alone
 Never Breakup
 Never Grave: The Witch and the Curse
+Never Happened
 Never Mourn
 Never Second in Rome
 Never Sort By Color
@@ -14847,7 +14857,6 @@ Ninja Dash 3D
 Ninja Emaki
 Ninja Epic Adventure
 Ninja Fun
-Ninja Gaiden
 Ninja Gaiden 3: Razor's Edge
 Ninja Gaiden 4
 Ninja Gaiden Black
@@ -14946,6 +14955,7 @@ Nobody Saves the World
 Nobody Wants to Die
 Nobody's Left
 Nobody: The Turnaround
+Nobunaga's Ambition: Rebirth
 Nobunaga's Ambition: Taishi
 Nock & Load
 Nocthra
@@ -15066,7 +15076,6 @@ OCTOPATH TRAVELER II
 ODDCORE
 OFC: Ultimate Fighting Club
 OFF
-OFF
 OHV
 OK Boomer
 OKAGE: Shadow King
@@ -15163,6 +15172,7 @@ Of Ash and Steel
 Of Guards and Thieves
 Of Life and Land
 Of Tanks and Demons III
+Off
 Off The Grid
 Off-Peak
 Off-Road With Your Friends
@@ -15261,6 +15271,7 @@ Once Upon a Puppet
 Once Upon a Shell
 Once a Pawn a King
 Once a Porn a Time
+One Billion Burgers Please
 One Billion Ducks
 One Button Games 5-in-1
 One Deck Dungeon
@@ -15656,12 +15667,10 @@ PHOGS!
 PHOGS! Demo
 PICO PARK
 PICO PARK 2
-PICO PARK:Classic Edition
 PIGFACE
 PIGGY: Hunt
 PING REDUX
 PIONER
-PIPE
 PIPE by BMX Streets
 PIT OF GOBLIN
 PITH
@@ -15700,7 +15709,7 @@ PROPHUNT
 PROXIMATE
 PSYCHO DEAD
 PUBG Ded.Net
-PUBG LITE
+PUBG Lite
 PUBG: BATTLEGROUNDS
 PUBG: BLINDSPOT
 PUBG: Black Budget
@@ -16004,7 +16013,6 @@ Penguin Colony
 Penguin Flight
 Penguin Helper
 Penguin Peak: The Leap of Faith
-Penguin Wars
 Penny's Big Breakaway
 Pentiment
 Penumbra: Black Plague
@@ -16064,6 +16072,7 @@ Pet the Cat
 Pet.Net
 Petal Runner
 Petal by Petal
+Petanque Bocce On Line
 Petit Game Collection Vol.1
 Petit Planet
 PetrolHeads
@@ -16139,6 +16148,7 @@ Pickle Pete
 Pickle Run
 Pickochet
 Pickupbal
+Pico Park: Classic Edition
 Picross Touch
 Pictopix
 Picture Party VR
@@ -16176,7 +16186,6 @@ Pin Climb
 Pin Strike
 PinKeep
 Pinata Smash: Incremental Circus
-Pinball
 Pinball Arcade
 Pinball FX
 Pinball FX Midnight
@@ -16203,6 +16212,7 @@ Pinku Kult: Hex Mortis
 Pioneers of Pagonia
 Pionero Capital
 Pip My Dice
+Pipe Dream
 Pipes Master
 Pipes.exe
 Pipistrello and the Cursed Yoyo
@@ -16428,14 +16438,14 @@ PokeMMO
 Poker Championship
 Poker Club
 Poker Fate
-Poker Legends: Tournaments
+Poker Legends: Texas Hold'em
 Poker Master
 Poker Night 2
 Poker Night at the Inventory
 Poker Pretty Girls Battle: Fantasy World Edition
 Poker Quest
 Poker Warlords
-PokerStars
+PokerStars: Online Poker Games
 PokéPath TD
 Pokémon Legends: Arceus
 Pokémon Legends: Z-A
@@ -17107,7 +17117,6 @@ RC Tandems
 RDS: The Official Drift Videogame
 RE:CALL
 REANIMAL
-REANIMAL: Friend's Pass
 REAVER
 REBOUND ARENA
 RED FLAG
@@ -17281,7 +17290,7 @@ Rain98
 Rainbow Advanced
 Rainbow Ascend: Anime Girls Go Up
 Rainbow Billy: The Curse of the Leviathan
-Rainbow Dash: Color This World
+Rainbow Dash
 Rainbow Gate
 Rainbow High: Runway Rush
 Rainbow Islands: Story of the Bubble Bobble 2
@@ -17428,6 +17437,7 @@ Realms of Alurya
 Realms of Magic
 Realpolitiks
 Realpolitiks 3: Earth and Beyond
+Reanimal: Friend's Pass
 Reap and Rush
 Reaper Actual
 Reaper Survivors
@@ -17606,8 +17616,8 @@ Resident Evil 3
 Resident Evil 3: Nemesis
 Resident Evil 3: Raccoon City Demo
 Resident Evil 4
-Resident Evil 4 Chainsaw Demo
 Resident Evil 4: Ultimate HD Edition
+Resident Evil 4: VR Mode
 Resident Evil 5
 Resident Evil 6
 Resident Evil 7: Biohazard
@@ -17932,6 +17942,7 @@ Rocket Bot Royale
 Rocket Car: Ultimate Ball League Machines
 Rocket Knight
 Rocket League
+Rocket League Kickoff Beta
 Rocket Lift
 Rocket Rats
 Rocket Scrapyard
@@ -18346,7 +18357,6 @@ SOS OPS!
 SOVL: Fantasy Warfare
 SPACETIME ODISSEY
 SPAM
-SPLIT FPV: Drone Racing
 SPLITGATE: Arena Reloaded
 SPRAWL
 SPRAWL zero
@@ -18722,7 +18732,6 @@ Sea Fantasy
 Sea Power: Naval Combat in the Missile Age
 Sea Salt
 Sea Warden
-Sea of Mutation: Rebirth
 Sea of Radiation
 Sea of Remnants
 Sea of Solitude
@@ -18732,6 +18741,7 @@ Sea of Survivors
 Sea of Thieves
 Sea of Thieves
 Sea of Thieves: 2024 Edition
+Sea of ​Mutation: Rebirth
 SeaColony
 SeaOrama: World of Shipping
 Seablip
@@ -20020,6 +20030,7 @@ Splintered
 Split
 Split Brain
 Split Brain Samsara
+Split FPV: Drone Racing
 Split Fiction
 Split Happens
 Split or Steal
@@ -21298,7 +21309,7 @@ Tanks vs Tanks
 Tanks vs Tanks: PvP
 Tanks: The Crusades
 Tanuki Tag
-Taora : Beginning
+Taora: Beginning
 Taora: Survival
 Tap Dungeon
 Tap Ninja
@@ -21379,7 +21390,7 @@ Tech Glitch
 Tech Market Simulator
 Tech Store Simulator
 Tech Support: Error Unknown
-Technicity: Prologue
+Technicity
 Techno Tanks
 Technotopia
 Techtonica
@@ -21503,10 +21514,10 @@ TetherGeist
 Tethered
 Tetrack
 Tetraminos
-Tetris
 Tetris Effect
 Tetris Effect: Connected
 Tetris Forever
+Tetris Online Poland
 Tetris Ultimate
 Tetris for Two
 Tetris: The Absolute - The Grand Master 2
@@ -21758,8 +21769,8 @@ The Dark Pictures Anthology: House of Ashes
 The Dark Pictures Anthology: House of Ashes - Friend's Pass
 The Dark Pictures Anthology: Little Hope
 The Dark Pictures Anthology: Man of Medan
+The Dark Pictures Anthology: The Devil In Me - Friend's Pass
 The Dark Pictures Anthology: The Devil in Me
-The Dark Pictures Anthology: The Devil in Me - Friend's Pass
 The Dark Pictures: Switchback VR
 The Dark Queen of Mortholme
 The Dark Rites of Arkham
@@ -21813,7 +21824,6 @@ The Dungeon Experience
 The Dungeon of Naheulbeuk: The Amulet of Chaos
 The Dwarves
 The Echoes
-The Economy Bros
 The Edge of Allegoria
 The Edge of Water
 The Elder Scrolls Adventures: Redguard
@@ -23035,7 +23045,7 @@ Tony Hawk's Underground
 Tony Hawk's Underground 2
 Tony Stewart's All-American Racing
 Tony and Clyde
-Too Angry to Clean
+Too Angry to Fall
 Too Deep To Quit
 Too Hot to Be True
 Too Human
@@ -23431,7 +23441,7 @@ Triangle Strategy
 Triangle: Cursed Town
 Tribal Hunter
 Tribal Wars
-Tribe XR | DJ Academy
+Tribe XR: DJ Academy
 Tribe: Primitive Builder
 Tribes of Midgard
 Tribes: Ascend
@@ -23621,7 +23631,7 @@ Twisted Tower
 Two Faced
 Two Lane
 Two Parsecs From Earth
-Two Player PARA SHOOT
+Two Player PARA Shoot
 Two Player Tanks
 Two Point Campus
 Two Point Hospital
@@ -23970,7 +23980,7 @@ V-Lover!
 V-Rally 4
 V.A Proxy
 V.A.U.L.T Protocol
-VA-11 HALL-A
+VA-11 HALL-A: Cyberpunk Bartender Action
 VAIL
 VALKYRIE CONNECT
 VALORANT
@@ -25309,7 +25319,7 @@ You Have 10 Seconds 2
 You Have to Win the Game
 You Know The Drill
 You Suck at Parking
-You Suck at Parking® - Complete Edition
+You Suck at Parking: Complete Edition
 You Will (Not) Remain
 You and Me and Her: A Love Story
 You are the Judge!
@@ -25335,13 +25345,13 @@ Yousei Daisensou: Touhou Sangetsusei
 Youtubers Life
 Youtubers Life 2
 Youtubers Life 3
-Ys I
 Ys IX: Monstrum Nox
 Ys ORIGIN
 Ys VIII: Lacrimosa of Dana
 Ys X: Nordics
 Ys X: Proud Nordics
 Ys vs. Trails in the Sky: Alternative Saga
+Ys: Ancient Ys Vanished Omen
 Ys: The Oath in Felghana
 Yu Crossing Animals
 Yu Escape / Monday
@@ -25398,7 +25408,6 @@ ZOETI
 ZOMBIE RAID: No One Survives
 ZOMBUTCHER
 ZONE L.O.S.T.
-ZULA Latino America
 Zaccaria Pinball
 Zad Archery
 Zaggy Car
@@ -25548,11 +25557,12 @@ Zouhri: The Cursed Blood
 Zueirama
 Zula
 Zula
+Zula Global
 Zula Teskilat
 Zuma
 Zuma Deluxe
-Zuma Deluxe
 Zuma's Revenge!
+Zuma: Deluxe
 Zumania: Magic Casual Puzzle
 Zumba Fitness World Party
 Zumba Marble Blast
@@ -25587,6 +25597,7 @@ Zynga Poker
 [Stories to Tell]: The Stoneville Incident
 _Cubeon
 a new life.
+among the SLEEP
 and Roger
 art of rally
 beaterCore
@@ -25718,6 +25729,7 @@ you're just imagining it
 Пушистая Мисс
 РУСЫ ПРОТИВ ЯЩЕРОВ 2
 Русы не против Ящерок
+كلمات متقاطعة
 ​The Ninja Saviors: Return of the Warriors
 おにぎり屋さんシミュレーター
 ウツロマユ - Hollow Cocoon - 体験版
@@ -25743,9 +25755,7 @@ you're just imagining it
 中華一商：傳承
 仁王３ 体験版
 你的老婆
-信長の野望･新生
 千恋＊万花
-在杰难逃 Ass Escape
 大逆転裁判1＆2　-成歩堂龍ノ介の冒險と覺悟-
 太鼓の達人 ドンダフルフェスティバル 体験版
 孵道
@@ -25767,7 +25777,6 @@ you're just imagining it
 違う星のぼくら
 違う星のぼくら　特別体験版
 魔法少女ノ魔女裁判 死遊体験版
-던전앤파이터
 마법소녀 카와이 러블리 즈큥도큥 바큥부큥 루루핑
 마비노기 영웅전
 메이플스토리
