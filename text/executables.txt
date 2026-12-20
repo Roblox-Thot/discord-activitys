@@ -6752,6 +6752,10 @@ river city ransom underground/rcru.exe
 rivergame-win64-shipping.exe
 rks.exe
 rks_e.exe
+rlbeta.exe
+rlbeta_eac_eos.exe
+rlbetabootstrapper.exe
+rlbetalauncher.exe
 roa2-win64-shipping.exe
 road 96 mile 0/road96-mile0.exe
 road 96/road 96.exe
