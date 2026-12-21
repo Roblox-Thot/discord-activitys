@@ -155,7 +155,7 @@
 5 Star Wrestling: ReGenesis
 50 Cent: Blood on the Sand
 50 Floors: The Paranormal Investigators Prologue
-50 Trillion Grains Of Sand
+50 Trillion Grains of Sand
 50 Years
 500 CALIBER CONTRACTZ
 500 FINGER FILLET
@@ -427,6 +427,7 @@ APPLESNATCH!
 AQUAPAZZA: Aquaplus Dream Match
 AQtion
 ARC Raiders
+ARCHIVIST: Tidy Up & Sort
 ARK: Survival Ascended
 ARK: Survival Evolved
 ARK: Ultimate Survivor Edition
@@ -1763,6 +1764,7 @@ BATTLESTAR GALACTICA Deadlock
 BATTLETECH
 BBQ Simulator: The Squad
 BBY DON'T HURT ME
+BE@RBRICK Heroes
 BEACHED
 BEAR, VODKA, STALINGRAD!
 BECROWNED
@@ -2197,7 +2199,6 @@ Bazooka: Rhythm Game
 Be Funny Now!
 Be My Horde
 Be Queen Bee
-Be@rbrick Heroes
 Beach Buggy Racing
 Beach Buggy Racing 2
 Beach Club Simulator 2024
@@ -4618,7 +4619,6 @@ Cover Fire
 Covid Smasher
 Cowboy Duel: Red Wild West Massacre
 Cowboy Life Simulator
-Cozy Archivist Simulator
 Cozy Banker
 Cozy Builder
 Cozy Campfire Club
