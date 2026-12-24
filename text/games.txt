@@ -294,6 +294,7 @@ A Quiet Place: The Road Ahead
 A Raven Monologue
 A Real Life Party
 A Room Where Art Conceals
+A Sector Darkly
 A Shelter Full of Cats
 A Short Hike
 A Simple Job
@@ -368,6 +369,7 @@ AEW: Fight Forever
 AFFECTED: The Manor
 AFK Arena
 AFK Journey
+AFK Throne
 AFL 23
 AFL 26
 AGRONOM
@@ -484,6 +486,7 @@ Above Snakes
 Above Snakes
 Above the Snow
 Abra-cooking-dabra
+Abriss: Build to Destroy
 Absconding Zatwor
 Absolum
 Absolute Dap
@@ -626,6 +629,7 @@ Aftercharge
 Afterconflict Lost War
 Afterglitch
 Afterimage
+Afterlight Survival
 Afterlove EP
 Aftermath Z: Red Pine Lake
 Afterparty
@@ -1557,6 +1561,7 @@ Astral Throne
 Astrea: Six-Sided Oracles
 Astria Ascending
 Astride
+Astro
 Astro & Suzy Go to the Beach
 Astro Colony
 Astro Duel 2
@@ -1859,6 +1864,7 @@ Baby Boomer 2: 35 Years Too Soon
 Baby Shark: Sing & Swim Party
 Baby Steps
 Back 4 Blood
+Back Then
 Back in Service: A Metro Driver
 Back to Bed
 Back to Belt
@@ -1908,6 +1914,7 @@ Backrooms: Wit's End
 Backseat
 Backseat Champions
 Backseat Drivers
+Backwoods Logger
 Backyard Baseball
 Backyard Baseball '01
 Backyard Baseball '97
@@ -2420,6 +2427,7 @@ Big Crown: Showdown
 Big Dig
 Big Drunk Satanic Massacre
 Big Fat Battle
+Big Giant Skateboard
 Big Helmet Heroes
 Big Helmet Heroes
 Big Hops Together
@@ -2919,6 +2927,7 @@ Bowling Alley Simulator
 Bowling in a Skate Park
 Bowling: Breakthrough Gaming Arcade
 Bowling: Project - Summer Ice
+Bowlo
 Box Bakery
 Box Clicker
 Box Dash
@@ -4849,6 +4858,7 @@ Crusaders Quest: Hero Town
 Crusaders Quest: Merge Chess
 Crusaders of Light
 Crusaders of the Lost Idols
+Crusaders vs One Billion Demons
 Crush Crush
 Crush the Castle Legacy Collection
 Crush the Industry
@@ -5083,6 +5093,7 @@ DEEP SPACE WAIFU: FLAT JUSTICE
 DEEP SPACE WAIFU: NEKOMIMI
 DEEPWARD
 DEFCON
+DEFECT
 DEFENDUN
 DEFICIT
 DEG
@@ -5118,6 +5129,7 @@ DJMAX Respect
 DK Online
 DKO: Divine Knockout
 DLC Quest
+DMTG
 DNF Duel
 DO NOT FEED THE VIRUS
 DOGWALK
@@ -5191,6 +5203,7 @@ Damascus Gear: Operation Tokyo HD
 Damikira
 Damned
 Damned 2
+Dan Dan the Tier List Together!
 DanMachi Battle Chronicle
 Dance Dash
 Dance Mania
@@ -6111,6 +6124,7 @@ Doloc Town
 Dolphin
 Dolphin Spirit: Ocean Mission
 Dome Keeper
+DomiDomiDomino
 Domina
 Dominatrix Simulator: Threshold
 Dominion
@@ -6425,6 +6439,7 @@ Drift Reign
 Drift Streets Japan
 Drift of the Hill
 Drift.Wav
+Drift.Wav II
 Drift86
 Drifter Star: Evolution
 Drifters Don't Brake: Midnight
@@ -6508,6 +6523,7 @@ Dub Together
 Dub With Friends
 Duck Detective: The Ghost of Glamping
 Duck Detective: The Secret Salami
+Duck Duck GOAL!
 Duck Game
 Duck Paradox
 Duck Run
@@ -6828,6 +6844,7 @@ Easy Delivery Co.
 Easy Dice for RPG/Tabletop
 Easy Flight Simulator
 Easy Red 2
+Eat First
 Ecchi Crush
 Ecchi Secrets
 Echo Generation 2
@@ -7775,6 +7792,7 @@ Fate Arena
 Fate Seeker
 Fate Trigger
 Fate War
+Fate/EXTRA Record
 Fate/Extella Link
 Fate/Extella: The Umbral Star
 Fate/Samurai Remnant
@@ -7794,6 +7812,7 @@ Fe
 Fear & Hunger
 Fear & Hunger 2: Termina
 Fear FA 98
+Fear Not: Christmas Night
 Fear Of Faith
 Fear The Reaper
 Fear Therapy
@@ -8696,6 +8715,7 @@ Galaxy Kart
 Galaxy Life
 Galaxy Princess Zorana
 Galaxy Shooter
+Galaxy Unwritten
 Galaxy of Pen and Paper
 Galaxy-X
 Galcon 2
@@ -8706,6 +8726,7 @@ Gallipoli
 Gallop Glory: Obstacle Racing & Horse Simulator
 Galumb
 Galvatein: Adventurer’s Guild
+Gambiarra Garage
 Gambit
 Gamble With Your Friends
 Gamblers Table
@@ -9833,6 +9854,7 @@ Hawken
 Hawken Reborn
 Hawthorn
 Hay! One Billion!
+Hayaku! Island of Darkness
 Haydee
 Haydee 2
 Haydee 3
@@ -9920,6 +9942,7 @@ Hell Clock
 Hell Deck
 Hell Girls
 Hell Is Other Demons
+Hell Is Other People
 Hell Is Others
 Hell Is Us
 Hell Let Loose
@@ -9974,6 +9997,7 @@ Helltaker
 Helluva Heist
 Helping the Hotties
 Helskate
+Hendichen
 Hentai - Area 51
 Hentai 3018
 Hentai Arena | Battle Royale
@@ -10319,6 +10343,7 @@ Hood
 Hood Tales Part 1: Morocco
 Hood Warfare
 Hood: Outlaws & Legends
+Hoodies Squad: Alcoholypse
 Hoofobia
 Hookah Haze
 Hooked on You: A Dead by Daylight Dating Sim
@@ -10434,6 +10459,7 @@ House of Legacy
 House of Lizards
 House of Necrosis
 House of the Dying Sun
+Houston, We Have a Spungus
 Hover Racer
 Hover: Revolt of Gamers
 Hoversteppers: Zone 1
@@ -11096,6 +11122,7 @@ Is It Wrong to Try to Shoot 'em Up Girls in a Dungeon?
 Is This Game Trying to Kill Me?
 Isekai Adventurer Guild
 Isekai Frontline
+Isekai Guardians
 Isekai∞Isekai
 Island Beekeeper
 Island Cities
@@ -11388,6 +11415,7 @@ Just King
 Just King Demo
 Just Move Fall Dungeon Endless Abyss
 Just Move: Clean City Messy Battle
+Just Place It: Tidy Up the Cozy House
 Just Read the Instructions
 Just Shapes & Beats
 Just Sing
@@ -11738,6 +11766,7 @@ KissBell
 Kitaria Fables
 Kitaria Fables Demo
 Kitchen Crisis
+Kitchen Tidy
 Kitchen Wars
 Kitchen Wars: Appetiser
 Kiteretsu Soudan Dial
@@ -11779,6 +11808,7 @@ Knightfall: A Daring Journey
 Knightica
 Knightin'+
 Knightly Passions
+Knights & Nonsense
 Knights College 2
 Knights End
 Knights Within
@@ -12064,6 +12094,7 @@ Last Pirates: Die Together
 Last Remains
 Last Report
 Last Salaryman: Survival Idle RPG
+Last Store on Earth
 Last Tide
 Last Train Home
 Last Train Outta' Wormtown
@@ -12211,6 +12242,7 @@ Lestvitsa
 Let 'Em Cast
 Let It Die
 Let It Flow
+Let It Snow
 Let Me In
 Let Them Come
 Let Them Come: Onslaught
@@ -12260,6 +12292,7 @@ Liar's Bar
 Liar's Lounge
 Liar's Pub
 Liar's Saloon
+Lia’s Rolling Club
 Liberated: Enhanced Edition
 Librarian: Tidy Up the Arcane Library!
 Library of Ruina
@@ -13109,6 +13142,7 @@ Malum Escape
 Malware
 Mama's Sleeping Angels
 Mamon King
+Man and Dog
 Man of the House
 Mana Spark
 ManaSoul
@@ -13121,6 +13155,7 @@ Mangavania 2
 Mango's Fisharium
 Mangui
 Manhunt
+Manhunt 2
 Manifold Garden
 Mannequin
 Manor Lords
@@ -13692,6 +13727,7 @@ Mimpi Dreams
 Mina the Hollower
 Minami Lane
 Minato
+Mind My Mines
 Mind Over Magic
 Mind Over Magnet
 Mind Scanners
@@ -14542,6 +14578,7 @@ NUTMEG!
 NVIDIA VR Funhouse
 Nadir: A Grimdark Deckbuilder
 Naheulbeuk's Dungeon Master
+Naishitai: The parts I'm missing.
 NaissanceE
 Nakuma
 Namariel Legends: Iron Lord
@@ -14728,6 +14765,7 @@ Nevergrind
 Nevergrind Online
 Neverlast
 Neverlooted Dungeon
+Neverwake
 Neverway
 Neverwinter
 Neverwinter Nights: Enhanced Edition
@@ -14801,6 +14839,7 @@ Night Raider
 Night Rolls Cozy Store
 Night Run
 Night Security
+Night Shift Hospital
 Night Shift Nurses
 Night Shippers
 Night Swarm
@@ -14816,6 +14855,7 @@ Nightfall Secrets
 Nighthawks
 Nighthold
 Nighthold: Number 1
+Nightholme
 Nightingale
 Nightly Escape
 Nightmare Boy
@@ -14964,6 +15004,7 @@ Nobody Saves the World
 Nobody Wants to Die
 Nobody's Left
 Nobody: The Turnaround
+Nobunaga Arena
 Nobunaga's Ambition: Rebirth
 Nobunaga's Ambition: Taishi
 Nock & Load
@@ -15204,6 +15245,7 @@ Ogre
 Ogre Chambers 2222
 Ogre Tale
 Ogu and the Secret Forest
+Oh Apollo!
 Oh Baby! Kart
 Oh Balls Merge
 Oh Deer
@@ -15305,6 +15347,7 @@ One More Bang
 One More Depth
 One More Flight
 One More Lawn
+One More Mix
 One More Rock!
 One Move Away
 One Night Stand
@@ -15717,6 +15760,7 @@ PROJEKT GODHAND
 PROPHUNT
 PROXIMATE
 PSYCHO DEAD
+PSYKOS
 PUBG Ded.Net
 PUBG Lite
 PUBG: BATTLEGROUNDS
@@ -15968,6 +16012,7 @@ Patron
 Pattaya Simulator
 Paunch
 Paunch 2
+Pave the Universe
 Paver: Tidy Up Together
 Pavlov VR
 Paw Patrol: Grand Prix
@@ -17878,6 +17923,7 @@ Road Hell
 Road Kings
 Road Maintenance Simulator
 Road Maintenance Simulator 2: Winter Services
+Road Rash
 Road Rash: 30th Anniversary Edition
 Road Redemption
 Road Stomp
@@ -18513,6 +18559,7 @@ Sakura Succubus 2
 Sakura Succubus 3
 Sakura Swim Club
 Sakura Wars
+Sakura no Uta: To Dance Over the Cherry Blossoms
 Sakuya Izayoi Gives You Advice and Dabs
 Salary Man Escape
 Saleblazers
@@ -18587,6 +18634,7 @@ Santa Claus: Breakthrough Gaming Arcade
 Santa Flappy
 Santa Rockstar HD
 Santa's Chimney Quest
+Santa's Shop Tidy Up
 Santa's Speedy Quest
 Santa's Workshop
 Santa's World
@@ -18648,6 +18696,7 @@ Scars of Honor
 Scary Game
 Scary Game 2: The Mad Shepherd
 Scary Teacher 3D
+Scary Trucker
 Scauage
 Scavenger Hunt: Italy
 Scavenger Hunt: Switzerland
@@ -18864,11 +18913,13 @@ Sephiria
 September 7th
 Seraph's Last Stand
 Serena
+Sergeant Simulator
 Serial Cleaner
 Serial Cleaners
 Serial Lover
 Serial World
 Series Makers
+Serious Bigness
 Serious Sam 3 VR: BFE
 Serious Sam 3: BFE
 Serious Sam 4
@@ -19440,6 +19491,7 @@ Slave Zero X
 Slaves of Rome
 Slay All Bosses: Idle
 Slay Together
+Slay the GoblinZ
 Slay the Princess
 Slay the Princess
 Slay the Spire
@@ -19759,6 +19811,7 @@ Sort Them Ducks
 Sort Them Fish
 Sort of Magic
 Sort the Bunnies
+Sorted by Christmas
 Sorting Inc
 Soul Axiom
 Soul Chained
@@ -20333,6 +20386,7 @@ Steel Rain
 Steel Rats
 Steel Seed
 Steel Soul Shaper
+Steel Wolverines: Modern Armored Combat
 SteelFront
 Steelrising
 Steep
@@ -20952,6 +21006,7 @@ Suspects: Mystery Mansion
 Suspencil
 Suzerain
 Suzukuri Dungeon: Karin in the Mountain
+Suzy Says!
 Svarog's Dream
 Sven Co-op
 Sven: Completely Screwed
@@ -20982,6 +21037,7 @@ Sweet Home
 Sweet Home Look And Find
 Sweet Sugar Candy
 Sweet Transit
+Sweetie's Motel
 Swelter
 Swimmer
 Swimsanity!
@@ -22140,6 +22196,7 @@ The Last Case of Benedict Fox
 The Last Cat in the Universe
 The Last Citadel
 The Last Clockwinder
+The Last Delivery Man on Earth
 The Last Disease Z
 The Last Door: Collector's Edition
 The Last Door: Complete Edition
@@ -22286,6 +22343,7 @@ The Mims Beginning
 The Ministry of Time VR: Save the time
 The Misadventures of P.B. Winterbottom
 The Misfits
+The Misprint: One in a Million Words
 The Monarch: First Light
 The Money Pit
 The Monkey P
@@ -22423,6 +22481,7 @@ The Refuge
 The Regreening
 The Relic: First Guardian
 The Remake of the End of the Greatest RPG of All Time
+The Resilience Protocol
 The Reward of Cherishment and Eternity.
 The Rewinder
 The Rex T
@@ -22841,6 +22900,7 @@ Tidy Mart
 Tidy Up
 Tidy Up History
 Tidy Up Together
+Tidy Up the Christmas Market
 Tidy Up the Christmas Shop
 Tidy Up the Flower Shop
 Tidy Up the Flower Shop: Christmas
@@ -23523,6 +23583,7 @@ Tropico 5: Penultimate Edition
 Tropico 6
 Tropico 6: Next Gen Edition
 Tropico 7
+Trouble Party
 Trouble Witches Final! Episode 01: Daughters of Amalgam
 Troublemaker 2: Beyond Dream
 Trove
@@ -23794,6 +23855,7 @@ Unbound: Worlds Apart
 Unbox the Room
 Unbox: Newbie's Adventure
 Unboxathon
+Unboxed: Idle Case Tycoon
 Unboxing the Cryptic Killer
 Unbridled: Horse Designer
 Unbridled: That Horse Game
@@ -23893,6 +23955,7 @@ Universe Sandbox
 Universe Sandbox Legacy
 Universe for Sale
 University 33
+University Architect
 Unknown Tapes
 Unknowz
 Unleash
@@ -23997,6 +24060,7 @@ V.A Proxy
 V.A.U.L.T Protocol
 VA-11 HALL-A: Cyberpunk Bartender Action
 VAIL
+VALHALL
 VALKYRIE CONNECT
 VALORANT
 VANRAN
@@ -24090,6 +24154,7 @@ Vampire
 Vampire Clans
 Vampire Crawlers: The Turbo Wildcard from Vampire Survivors
 Vampire Hunters
+Vampire Party
 Vampire Survivors
 Vampire Therapist
 Vampire's Fall 2
@@ -24174,6 +24239,7 @@ Veterum
 Vexlands
 ViRo Playspace
 Vibe Clicker
+Vibe Train
 Vibes
 Victor Vran
 Victoria 3
@@ -24469,6 +24535,7 @@ Warcraft III: Reign of Chaos
 Warden's Will
 Wardens of Avalon
 Wardrum
+Warehouse Catastrophe
 Warface
 Warfactory
 Warfare Legacy Collection
@@ -24745,10 +24812,10 @@ What the Buck?!
 What the Dub?!
 What the Fog
 What'Sub
-What's in the box?
 What's the Password?
 What's under your blanket !?
 Whatever It Takes
+What’s in the Box?
 Wheel Make It
 Wheel Riders
 Wheel World
@@ -24928,7 +24995,7 @@ Winter Cats
 Winter Games 2023
 Winter Memories
 Winter Resort Simulator
-Winter Resort Simulator Season 2
+Winter Resort Simulator 2
 Winter Sports Games
 Winter Survival
 Winter Survival
