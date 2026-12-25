@@ -6722,6 +6722,7 @@ Dynasty Warriors 8: Xtreme Legends Complete Edition
 Dynasty Warriors 9
 Dynasty Warriors 9: Empires
 Dynasty Warriors: Godseekers
+DynoRacer: Racing & Car Tuning
 Dynomite Deluxe
 Dyo
 Dyping Escape
@@ -8445,6 +8446,7 @@ Friday the 13th: Killer Puzzle
 Friday the 13th: The Game
 Fridge Escape
 FriendOS
+Friendgeist
 Friendly Steps
 Friends vs Friends Demo
 Friends vs. Friends
@@ -9682,6 +9684,7 @@ Half-Life: Restored
 Half-Life: Source
 Halftime Heroes
 Halley's Comet
+Hallmoot: Manage Your Fief
 Halloween Bubble Shooter
 Halloween Candy Break
 Halloween Candy Break 2
@@ -9752,6 +9755,7 @@ Handyman Fantasy
 Handyman Legend
 Handymen Together
 Hang Glider Simulator
+Hangout
 Hangtime!
 Hanz Puppetguns
 Haphazard Angel
@@ -11931,7 +11935,6 @@ L.O.L Surprise! B.B.s Born to Travel: On Vacay
 L.O.L. Surprise! B.B.s Born to Travel
 LA Cops
 LABYRINTHINE
-LAN Party
 LANESPLIT
 LAPIN
 LASER LAB
@@ -12137,6 +12140,7 @@ Le Tour de France: Season 2017
 Lead and Gold: Gangs of the Wild West
 Leaf Blower Co.
 Leaf Blower Revolution: Idle Game
+Leaf Sorter Revolution
 Leaf it Alone
 Leafborn
 Leafling Online
@@ -13142,7 +13146,7 @@ Malum Escape
 Malware
 Mama's Sleeping Angels
 Mamon King
-Man and Dog
+Man and Dog: Small Game Hunt
 Man of the House
 Mana Spark
 ManaSoul
@@ -13159,6 +13163,7 @@ Manhunt 2
 Manifold Garden
 Mannequin
 Manor Lords
+Mansion of Oblivion
 Mansions of Madness
 Manual Samuel
 Many Faces
@@ -14820,8 +14825,8 @@ Nicotine Merchant Simulator
 Nidhogg
 Nidhogg 2
 NieR Replicant ver.1.22474487139...
+NieR: Automata
 NieR: Automata - BECOME AS GODS Edition
-NieR:Automata
 Nientum: Opus Zero
 Niffelheim
 Nigate Tale
@@ -15156,6 +15161,7 @@ OUTERPLANE
 OUTLAWED
 OUTLiER
 OVERKILL's The Walking Dead
+OVERSPRAY
 OVIS LOOP
 OVRDARK: A Do Not Open story
 OVRdrop
@@ -17923,7 +17929,7 @@ Road Hell
 Road Kings
 Road Maintenance Simulator
 Road Maintenance Simulator 2: Winter Services
-Road Rash
+Road Rash: 30th Anniversary Edition
 Road Rash: 30th Anniversary Edition
 Road Redemption
 Road Stomp
@@ -20370,6 +20376,7 @@ Steambirds Alliance
 Steambirds Alliance Open Beta
 Steampunch
 Steampunk Voyage
+Steel Aces
 Steel Ark
 Steel Artery: Train City Builder
 Steel Ball Race
@@ -22294,6 +22301,7 @@ The Lonesome Guild
 The Long Dark
 The Long Drive
 The Long Journey Home
+The Long Mine
 The Longest Journey
 The Longest Sword
 The Looker
@@ -23010,6 +23018,7 @@ Tip Top
 Tita Planet
 Titan Attacks!
 Titan Chaser
+Titan Hunters
 Titan Quest
 Titan Quest Anniversary Edition
 Titan Quest II
@@ -23038,6 +23047,7 @@ Tobacco Shop Simulator
 Toby: The Secret Mine
 Toca Life World
 Toca Lifes Simulation
+Todo Crew
 ToeJam & Earl: Back in the Groove
 Tofas Sahin: Online Car Driving
 Together After Dark
@@ -23956,6 +23966,7 @@ Universe Sandbox Legacy
 Universe for Sale
 University 33
 University Architect
+Unknown Passenger 47
 Unknown Tapes
 Unknowz
 Unleash
