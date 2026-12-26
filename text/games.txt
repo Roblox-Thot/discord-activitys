@@ -6532,6 +6532,7 @@ Duck Season PC
 Duck Simulator 2
 Duck Souls
 DuckTales: Remastered
+Duckload
 Duckoleon
 Ducks
 Ducks Can Drive
@@ -8342,6 +8343,7 @@ Fortress Merge
 Fortress S
 Fortress V2
 FortressCraft Evolved!
+FortressCraft: Phoenix
 Forts
 Fortune Mill
 Fortune Seller
@@ -10477,6 +10479,7 @@ How Many Dudes?
 How Much for the Body in the Freezer
 How They Built the Pyramids
 How We Soar
+How to Chop Down 100000 Trees
 How to Destroy a City
 How to Fish
 How to Grow Your Sausage
@@ -10897,6 +10900,7 @@ Incremental Epic Hero 2
 Incremental Factory
 Incremental Fishing
 Incremental Infinity
+Incremental Pachinko Heaven
 Incremental Pain Profit
 Incremental RTS
 Incremental Town RPG
@@ -12131,6 +12135,7 @@ Layers of Fear
 Layers of Fear 2
 Laysara: Summit Kingdom
 Lazy Kickers
+Lazy River
 Lazy Witch's Factory
 Le Dernier Don
 Le Mans Ultimate
@@ -13465,6 +13470,7 @@ Mekorama
 Melatonin
 Melatonin Demo
 Melbits World
+Melisa
 Mell Kiss
 Melody's Escape
 Melody's Melon Mania
@@ -15265,6 +15271,7 @@ Oh...Sir!! The Insult Simulator
 OhShape
 Oharion
 Oil Empire
+Oink & Coin
 Ok I Pull Up
 Okey Online
 Okko the Exiled
@@ -15387,6 +15394,7 @@ OneBit Adventure
 OnePiece Puzzles
 OneShift
 OneShot
+OneShot: The Pancake Episode
 OneShot: World Machine Edition
 Onechanbara: Bikini Samurai Squad
 Onee Chanbara Origin
@@ -18661,6 +18669,7 @@ Sato Killing Time Chat.exe
 Saturn
 Saudi Drift
 Saurian
+Saurora
 Sauve le Shérif
 Savage Lands
 Savage Reign
@@ -21347,6 +21356,7 @@ Tales of Zestiria
 Tales of the Black Forest
 Tales of the Moon
 Tales of the Shire
+Tales of the Trade
 Talespinner
 Talisman: Digital 5th Edition
 Talisman: Digital Edition
@@ -21400,6 +21410,7 @@ Tappy Tilt
 Targeted: -10 Days
 Tarisland
 Tarnished Blood
+Task Bar & Dragons
 Task Bar Cube
 Task Bar Deads
 Task Bar of Ragnalis
@@ -23774,6 +23785,7 @@ UNFROST
 UNI
 UNITED 1944
 UNKNOWN 9: AWAKENING
+UNKNOWN PASSENGER 47
 UNLOVED
 UNO
 UNO Demo
@@ -23941,6 +23953,7 @@ Unfit
 Unforgettable Love
 Unforgiving - A Northern Hymn
 Unfortunate Spacemen
+Unfriendly Friend
 Unharvest
 Unheard
 Unholy Heights
@@ -23966,7 +23979,6 @@ Universe Sandbox Legacy
 Universe for Sale
 University 33
 University Architect
-Unknown Passenger 47
 Unknown Tapes
 Unknowz
 Unleash
