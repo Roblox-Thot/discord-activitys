@@ -16193,7 +16193,6 @@ Phonopolis
 Photography Simulator
 Photomaly
 Phozon
-Physician Simulator
 PiKUNiKU
 PianoGlow
 Pic-Me!
@@ -16532,6 +16531,7 @@ Police Simulator: Patrol Officers
 Police Station Simulator
 Police Stories
 Police Stories: The Academy
+Poliklinika: Physician Simulator
 Polimines: Deluxe
 Politics The Game
 Polterguys
