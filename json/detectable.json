@@ -226978,8 +226978,8 @@
                 "apple": {
                     "descriptors": [
                         11,
-                        2,
                         10,
+                        2,
                         13
                     ],
                     "rating": 5
@@ -259206,8 +259206,8 @@
             "agency_ratings": {
                 "esrb": {
                     "descriptors": [
-                        10,
                         26,
+                        10,
                         3
                     ],
                     "rating": 4
@@ -265961,7 +265961,9 @@
         "content_classification": {
             "agency_ratings": {
                 "apple": {
-                    "descriptors": [],
+                    "descriptors": [
+                        1
+                    ],
                     "rating": 2
                 },
                 "esrb": {
@@ -276379,7 +276381,8 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [
-            "Action"
+            "Action",
+            "Comedy"
         ],
         "third_party_skus": [
             {
@@ -289210,7 +289213,7 @@
         "hook": true,
         "icon_hash": "8cba97422883a49e8621ba5bbaa21efd",
         "id": "1162428887066742904",
-        "name": "KovaaK's Aim Trainer",
+        "name": "KovaaK's",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
@@ -552743,8 +552746,8 @@
                 "apple": {
                     "descriptors": [
                         34,
-                        30,
                         22,
+                        30,
                         31
                     ],
                     "rating": 4
@@ -657072,8 +657075,8 @@
                 "esrb": {
                     "descriptors": [
                         35,
-                        26,
-                        18
+                        18,
+                        26
                     ],
                     "rating": 3
                 },
@@ -701413,6 +701416,10 @@
                         29
                     ],
                     "rating": 1
+                },
+                "pegi": {
+                    "descriptors": [],
+                    "rating": 2
                 }
             }
         },
@@ -753584,7 +753591,9 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Fantasy"
+        ],
         "third_party_skus": [
             {
                 "distributor": "steam",
@@ -754685,9 +754694,7 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [
-            "Action"
-        ],
+        "themes": [],
         "third_party_skus": [
             {
                 "distributor": "steam",
@@ -803226,7 +803233,9 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Horror"
+        ],
         "third_party_skus": [
             {
                 "distributor": "steam",
@@ -849749,7 +849758,8 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [
-            "Fantasy"
+            "Fantasy",
+            "Horror"
         ],
         "third_party_skus": [
             {
