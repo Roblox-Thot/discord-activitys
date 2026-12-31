@@ -1012,6 +1012,7 @@ Angel Engine
 Angel Investor Simulator
 Angel Legion
 Angel Wings
+Angelfall
 Angeline Era
 Angels Fall First
 Angels Online Global
@@ -1467,6 +1468,7 @@ Ascend: Reborn
 Ascenders: Beyond the Peak
 Ascendshaft
 Ascendshaft and Endless Shaft
+Ascenfell
 Ascension: Deckbuilding Game
 Ascent of Ashes
 Ascent of Kings
@@ -1890,6 +1892,7 @@ Backrooms Anomaly: Pools
 Backrooms Break
 Backrooms Brotherhood
 Backrooms Cleanup Crew
+Backrooms Clicker
 Backrooms Horror Escape
 Backrooms Lost Dimension
 Backrooms Lost Runners
@@ -1910,6 +1913,7 @@ Backrooms: Partygoers
 Backrooms: Realm of Shadows
 Backrooms: The Project
 Backrooms: Together Escape
+Backrooms: Trapped Inside
 Backrooms: Wit's End
 Backseat
 Backseat Champions
@@ -2766,6 +2770,7 @@ Bluey's Happy Snaps
 Bluey: The Videogame
 Blush Blush
 Board Game Society
+Board game party
 BoardLand
 Boars in Rome
 Boat Crew
@@ -2920,6 +2925,7 @@ Bounty Star
 Bounty Train
 Bounty of One
 Bounty: Drag Racing
+Bow Before the Horde
 Bow-wow Battle
 Bowl Big
 Bowling (Story Six) (Pammy Version) - Project: Summer Ice
@@ -3269,6 +3275,7 @@ CABAL Online
 CAIRN
 CALLUS
 CALX
+CAPITALIUM
 CAPTURED
 CAPTURED 2
 CARAVAN STORIES
@@ -3464,6 +3471,7 @@ Canfield Solitaire Collection
 Cannibal Cuisine
 Cannon Army
 Cannon Dancer: Osman
+Cannon Keep
 Canvas of Kings
 Canvas the Gallery
 Capcom Arcade 2nd Stadium
@@ -3929,6 +3937,7 @@ Chess Ultimate
 Chess Ultra
 Chess You
 Chess for Idiots
+Chess for Xbox & Windows
 Chess'Extra
 Chess.com
 Chess2
@@ -4859,6 +4868,7 @@ Crusaders Quest: Merge Chess
 Crusaders of Light
 Crusaders of the Lost Idols
 Crusaders vs One Billion Demons
+Crush Club
 Crush Crush
 Crush the Castle Legacy Collection
 Crush the Industry
@@ -5145,6 +5155,7 @@ DOOM Eternal
 DOOM VFR
 DOOM: The Dark Ages
 DOOMBLADE
+DOPAGAKI FINAL FLASH
 DORAEMON STORY OF SEASONS
 DORONKO WANKO
 DOWNHILL
@@ -5436,6 +5447,7 @@ Dead Take
 Dead Tomb
 Dead Watch
 Dead Weight
+Dead Zone Revive
 Dead as Disco
 Dead by Daylight
 Dead or Alive 1 Ultimate
@@ -5588,6 +5600,7 @@ Deep Panic
 Deep Rock Galactic
 Deep Rock Galactic: Rogue Core
 Deep Rock Galactic: Survivor
+Deep Shaft
 Deep Sky Derelicts
 Deep Sky Derelicts: Definitive Edition
 Deep Sleep Trilogy
@@ -6145,6 +6158,7 @@ Don't Die, Collect Loot
 Don't Die, Minerva!
 Don't Die, Mr. Robot!
 Don't Disturb Your STEPMOM
+Don't Drain the Lake
 Don't Drop The Cake
 Don't Escape Trilogy
 Don't Escape: 4 Days to Survive
@@ -6524,6 +6538,7 @@ Dub With Friends
 Duck Detective: The Ghost of Glamping
 Duck Detective: The Secret Salami
 Duck Duck GOAL!
+Duck Factory
 Duck Game
 Duck Paradox
 Duck Run
@@ -7068,6 +7083,7 @@ Endless Space 2
 Endless War: Defense
 Endless World
 Endless Zone
+Endlight
 Endling: Extinction is Forever
 Endoparasitic
 Endoparasitic 2
@@ -7954,6 +7970,7 @@ Finalizer: Super Transformation
 Finals Week
 Find 100 Ducks and Blast Them!
 Find 101 Doomers
+Find All 10: Greece
 Find All 3: Travel
 Find All 4: Magic
 Find All: Christmas
@@ -8047,6 +8064,7 @@ Fishing Master
 Fishing Planet
 Fishing Shop Simulator
 Fishing Sim World: Pro Tour
+Fishing Star: World Tour
 Fishing: Barents Sea
 Fishing: North Atlantic
 Fishlike
@@ -8732,6 +8750,7 @@ Galumb
 Galvatein: Adventurer’s Guild
 Gambiarra Garage
 Gambit
+Gamble Taker
 Gamble With Your Friends
 Gamblers Table
 Gambonanza
@@ -9859,6 +9878,7 @@ Havocado
 Hawken
 Hawken Reborn
 Hawthorn
+Hay in a Needlestack
 Hay! One Billion!
 Hayaku! Island of Darkness
 Haydee
@@ -10121,6 +10141,7 @@ Hexcells Infinite
 Hexcells Plus
 Hexen II
 Hexen: Beyond Heretic
+Hexfire
 Hexguardian
 Hexic
 Hexic 2
@@ -10480,6 +10501,7 @@ How Much for the Body in the Freezer
 How They Built the Pyramids
 How We Soar
 How to Chop Down 100000 Trees
+How to Christmas
 How to Destroy a City
 How to Fish
 How to Grow Your Sausage
@@ -10959,6 +10981,7 @@ Infinite Chump
 Infinite Lagrange
 Infinite Lives
 Infinite Loop: Incremental
+Infinite Rails
 Infinite Ruins
 Infinite Soul
 Infinite Space
@@ -11409,6 +11432,7 @@ Just Dance 2025 Edition
 Just Dance 2026 Edition
 Just Dance: Disney Party 2
 Just Die Already
+Just Dig
 Just Dying
 Just Eat Sushi!
 Just Find It
@@ -11622,6 +11646,7 @@ Kido: Ride on Time
 Kids' Jigsaw Planet
 Kika & Daigo: A Curious Tale
 Kiki
+Kill Fee
 Kill It With Fire
 Kill Strain
 Kill The Crows
@@ -13476,6 +13501,7 @@ Melody's Escape
 Melody's Melon Mania
 Melon
 Melon Sandbox
+Melt Antarctica
 Meltdown Crew
 Meltopia
 Melty Blood Actress Again Current Code
@@ -13533,6 +13559,7 @@ Mermaidio
 Mermaidio 2
 Mermaidio 3
 Merrily Perilly
+Merry Nightmares
 Mesmalie
 Mesozoic Dawn
 Message From Aliens
@@ -14048,6 +14075,7 @@ Monster Prom: XXL
 Monster Rancher 1 & 2 DX
 Monster Sanctuary
 Monster Slayers
+Monster Strike
 Monster Tiles TD
 Monster Train
 Monster Train 2
@@ -14211,6 +14239,7 @@ Mount and Blade Warband - Demo
 Mountain
 Mountain Legends 4: Air Wings
 Mounted Knights Battle: Medieval Warrior Honor Simulator
+Mourning Tide
 Mouser
 Mouthwashing
 Movavi Video Suite
@@ -14819,6 +14848,7 @@ Ni no Kuni II: Revenant Kingdom - The Prince's Edition
 Ni no Kuni: Wrath of the White Witch Remastered
 Nice Day for Fishing
 Nice Jumper
+Nice Try, Officer!
 Niche: A Genetics Survival Game
 Nickelodeon All-Star Brawl
 Nickelodeon All-Star Brawl 2
@@ -15148,6 +15178,7 @@ OMON Simulator
 OMORI
 OMSI 2
 ONE BTN BOSSES
+ONE MORE DIVE
 ONE PIECE ODYSSEY
 ONE PIECE: Bounty Rush
 ONE PIECE: PIRATE WARRIORS 4
@@ -15769,6 +15800,7 @@ PRO: Push React Outgun
 PROFITS 2167: Planetary Resource Optimization & Freight Infrastructure Technician Simulator
 PROJECT MIX
 PROJECT QUARANTINE Demo
+PROJECT SENA
 PROJECT: PLAYTIME
 PROJEKT GODHAND
 PROPHUNT
@@ -16065,6 +16097,7 @@ Pecking Order
 PeeVPee
 PeeWee Purpdrank's FOENEM Clicker
 Peekaboo
+Peel the Earth
 Peeping Dorm Manager
 Peepo Island
 PegIdle
@@ -16249,6 +16282,7 @@ Pillars of Eternity: Complete Edition
 Pilot Flight Simulation
 Pilot Sports
 Pimbolas
+Pimple Pop
 Pin Climb
 Pin Strike
 PinKeep
@@ -17233,6 +17267,7 @@ ROMEO IS A DEAD MAN
 ROMUL
 ROOT
 ROUTINE
+RObotzi Rocket Sleigh
 RP7: Spin Your Own Encounter
 RPG Chess
 RPG MO
@@ -17846,6 +17881,7 @@ Rift of the NecroDancer Level Editor
 Rift: Genesis
 RiftStar Raiders
 Rigid Force Alpha
+Rigor Movers
 Riichi City
 RimWorld
 Rina's Undercover Train Operation
@@ -19602,6 +19638,7 @@ Smilemo
 Smily Angry
 Smithworks
 Smittys Patrol
+Smoke & Lottery Simulator
 Smoke and Sacrifice
 Smurfs Kart
 Smushi Come Home
@@ -20325,6 +20362,7 @@ Starlight Re:Volver
 Starliners
 Starlink: Battle for Atlas
 Starlit Adventures
+Starlit Archive: Idle Collector
 Starlit KART Racing
 Starlit World
 Starmancer
@@ -20742,6 +20780,7 @@ Summer's Heartbeat
 Summer: Life in the Countryside
 Summerland
 Summertime Madness
+Summit's Wrong
 Summon
 Summon Night 6: Lost Borders
 Summon: Joint Escape
@@ -21970,6 +22009,7 @@ The Farmer Was Replaced
 The Fast Journey
 The Fermi Paradox
 The Final Exam
+The Final Gold
 The Final Round
 The Final Station
 The Fine Art of Murder
@@ -22691,6 +22731,7 @@ The Unworthy
 The Upturned
 The Ur-Quan Masters
 The Use of Life
+The Usual, Please
 The Utility Room
 The Vagrant
 The Vale: Shadow of the Crown
@@ -25217,6 +25258,7 @@ Worlds Upon The Wind
 Worlds of Aria
 Worldwide Rush
 Worm Capitalist
+Worm Harvest
 Worm War
 Worm War: Greengrocer
 Worm.is: The Game
